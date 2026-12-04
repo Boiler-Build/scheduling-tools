@@ -1,0 +1,39 @@
+course,title,section,crn,type,campus,days,start_time,end_time,room,instructors,seats_open,capacity
+CS 25000,Computer Architecture,LE1,13293,Lecture,West Lafayette,MWF,09:30,10:20,MATH 175,Zhiyuan Li,31,180
+CS 25000,Computer Architecture,PIN,35134,Lecture,Indianapolis,MWF,15:30,16:20,SL 010,Zhiyuan Li,17,30
+CS 25000,Computer Architecture,001,35133,Laboratory,Indianapolis,R,11:30,13:20,SL 251,,17,30
+CS 25000,Computer Architecture,L01,13298,Laboratory,West Lafayette,W,13:30,15:20,LWSN B160,,3,24
+CS 25000,Computer Architecture,L02,13299,Laboratory,West Lafayette,T,15:30,17:20,LWSN B160,,4,24
+CS 25000,Computer Architecture,L03,21101,Laboratory,West Lafayette,T,13:30,15:20,LWSN B160,,1,22
+CS 25000,Computer Architecture,L04,21104,Laboratory,West Lafayette,T,11:30,13:20,LWSN B160,,1,22
+CS 25000,Computer Architecture,L05,21085,Laboratory,West Lafayette,F,11:30,13:20,LWSN B160,,16,22
+CS 25000,Computer Architecture,L06,21107,Laboratory,West Lafayette,R,11:30,13:20,LWSN B160,,3,22
+CS 25000,Computer Architecture,L07,10742,Laboratory,West Lafayette,W,15:30,17:20,LWSN B160,,0,22
+CS 25000,Computer Architecture,L08,10743,Laboratory,West Lafayette,R,15:30,17:20,LWSN B160,,3,22
+CS 34800,Information Systems,LE1,13399,Lecture,West Lafayette,TR,17:30,18:45,CL50 224,Hisham Ramadan Benotman,125,300
+CS 34800,Information Systems,PIN,35118,Lecture,Indianapolis,TR,10:30,11:45,LD 014,Hisham Ramadan Benotman,20,40
+CS 34800,Information Systems,001,35139,Practice Study Observation,Indianapolis,F,11:30,12:20,SL 251,,9,20
+CS 34800,Information Systems,002,10422,Practice Study Observation,Indianapolis,F,12:30,13:20,SL 251,,11,20
+CS 34800,Information Systems,P01,13404,Practice Study Observation,West Lafayette,F,09:30,10:20,HAAS G050,,13,30
+CS 34800,Information Systems,P02,13406,Practice Study Observation,West Lafayette,R,09:30,10:20,HAAS G050,,12,30
+CS 34800,Information Systems,P03,13408,Practice Study Observation,West Lafayette,W,11:30,12:20,HAAS G050,,12,30
+CS 34800,Information Systems,P04,13411,Practice Study Observation,West Lafayette,F,11:30,12:20,HAAS G050,,13,30
+CS 34800,Information Systems,P05,23097,Practice Study Observation,West Lafayette,T,16:30,17:20,HAAS G050,,13,30
+CS 34800,Information Systems,P06,30196,Practice Study Observation,West Lafayette,R,10:30,11:20,HAAS G050,,12,30
+CS 34800,Information Systems,P07,13410,Practice Study Observation,West Lafayette,T,13:30,14:20,HAAS G050,,12,30
+CS 34800,Information Systems,P08,13412,Practice Study Observation,West Lafayette,T,14:30,15:20,HAAS G050,,13,30
+CS 34800,Information Systems,P09,13415,Practice Study Observation,West Lafayette,W,10:30,11:20,HAAS G050,,12,30
+CS 34800,Information Systems,P10,35153,Practice Study Observation,West Lafayette,F,12:30,13:20,HAAS G050,,13,30
+CS 37300,Data Mining And Machine Learning,001,11622,Lecture,Indianapolis,TR,15:00,16:15,ET 304,Rajiv Ashu Khanna,26,40
+CS 37300,Data Mining And Machine Learning,LE1,11344,Lecture,West Lafayette,MWF,13:30,14:20,SMTH 108,"Mary Anne Anne Smart, Steve Robert Hanneke",39,180
+CS 37300,Data Mining And Machine Learning,LE2,21841,Lecture,West Lafayette,MWF,11:30,12:20,UC 114,"Mary Anne Anne Smart, Steve Robert Hanneke",41,180
+CS 38100,Introduction To The Analysis Of Algorithms,001,10312,Lecture,Indianapolis,MWF,13:30,14:20,ET 302,Konstantinos Ameranis,13,35
+CS 38100,Introduction To The Analysis Of Algorithms,LE1,36593,Lecture,West Lafayette,MWF,09:30,10:20,LILY G126,Christos Alexandros Psomas,6,165
+CS 38100,Introduction To The Analysis Of Algorithms,LE2,35051,Lecture,West Lafayette,MWF,12:30,13:20,BRNG 1278,Paul A Valiant,6,165
+CS 38100,Introduction To The Analysis Of Algorithms,002,10324,Practice Study Observation,Indianapolis,W,15:30,16:20,SL 247,,13,35
+CS 38100,Introduction To The Analysis Of Algorithms,P01,22504,Practice Study Observation,West Lafayette,F,10:30,11:20,WTHR 160,,1,55
+CS 38100,Introduction To The Analysis Of Algorithms,P02,22505,Practice Study Observation,West Lafayette,R,09:30,10:20,WALC 2088,,2,56
+CS 38100,Introduction To The Analysis Of Algorithms,P03,10396,Practice Study Observation,West Lafayette,T,16:30,17:20,WALC 3122,,3,54
+CS 38100,Introduction To The Analysis Of Algorithms,P04,15139,Practice Study Observation,West Lafayette,W,14:30,15:20,GRIS 102,,2,55
+CS 38100,Introduction To The Analysis Of Algorithms,P05,20306,Practice Study Observation,West Lafayette,F,09:30,10:20,WTHR 160,,2,55
+CS 38100,Introduction To The Analysis Of Algorithms,P06,21852,Practice Study Observation,West Lafayette,R,15:30,16:20,KNOY B033,,2,55
