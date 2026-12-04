@@ -1,0 +1,2058 @@
+{
+    "data": [
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "13298",
+                "13399",
+                "13408",
+                "35051",
+                "21852"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13298",
+                            "section": "L01",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 3,
+                                "capacity": 24,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 810,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13408",
+                            "section": "P03",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 12,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 690,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "21852",
+                            "section": "P06",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "R"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 50,
+                                    "room": "KNOY B033",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "13298",
+                "13399",
+                "13411",
+                "35051",
+                "21852"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13298",
+                            "section": "L01",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 3,
+                                "capacity": 24,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 810,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13411",
+                            "section": "P04",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 13,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "F"
+                                    ],
+                                    "start": 690,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "21852",
+                            "section": "P06",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "R"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 50,
+                                    "room": "KNOY B033",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "13298",
+                "13399",
+                "13415",
+                "35051",
+                "21852"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13298",
+                            "section": "L01",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 3,
+                                "capacity": 24,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 810,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13415",
+                            "section": "P09",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 12,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 630,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "21852",
+                            "section": "P06",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "R"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 50,
+                                    "room": "KNOY B033",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "10743",
+                "13399",
+                "13408",
+                "35051",
+                "15139"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "10743",
+                            "section": "L08",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 3,
+                                "capacity": 22,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "R"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13408",
+                            "section": "P03",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 12,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 690,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "15139",
+                            "section": "P04",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 870,
+                                    "minutes": 50,
+                                    "room": "GRIS 102",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "10743",
+                "13399",
+                "13411",
+                "35051",
+                "15139"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "10743",
+                            "section": "L08",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 3,
+                                "capacity": 22,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "R"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13411",
+                            "section": "P04",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 13,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "F"
+                                    ],
+                                    "start": 690,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "15139",
+                            "section": "P04",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 870,
+                                    "minutes": 50,
+                                    "room": "GRIS 102",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "10743",
+                "13399",
+                "13415",
+                "35051",
+                "15139"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "10743",
+                            "section": "L08",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 3,
+                                "capacity": 22,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "R"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13415",
+                            "section": "P09",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 12,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 630,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "15139",
+                            "section": "P04",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 870,
+                                    "minutes": 50,
+                                    "room": "GRIS 102",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "13299",
+                "13399",
+                "13408",
+                "35051",
+                "15139"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13299",
+                            "section": "L02",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 4,
+                                "capacity": 24,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13408",
+                            "section": "P03",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 12,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 690,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "15139",
+                            "section": "P04",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 870,
+                                    "minutes": 50,
+                                    "room": "GRIS 102",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "13299",
+                "13399",
+                "13408",
+                "35051",
+                "21852"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13299",
+                            "section": "L02",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 4,
+                                "capacity": 24,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13408",
+                            "section": "P03",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 12,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 690,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "21852",
+                            "section": "P06",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "R"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 50,
+                                    "room": "KNOY B033",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "13299",
+                "13399",
+                "13411",
+                "35051",
+                "15139"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13299",
+                            "section": "L02",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 4,
+                                "capacity": 24,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13411",
+                            "section": "P04",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 13,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "F"
+                                    ],
+                                    "start": 690,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "15139",
+                            "section": "P04",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "W"
+                                    ],
+                                    "start": 870,
+                                    "minutes": 50,
+                                    "room": "GRIS 102",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "reason": "5 days, starts 9:30 am, done by 6:45 pm, longest gap 2 h 10 min",
+            "crns": [
+                "13293",
+                "13299",
+                "13399",
+                "13411",
+                "35051",
+                "21852"
+            ],
+            "stats": {
+                "days": [
+                    "M",
+                    "T",
+                    "W",
+                    "R",
+                    "F"
+                ],
+                "start": 570,
+                "end": 1125,
+                "gapMinutes": 420,
+                "longestGap": 130,
+                "online": 0,
+                "gpa": 3.01,
+                "gpaCourses": 3
+            },
+            "courses": [
+                {
+                    "slug": "cs-25000",
+                    "subject": "CS",
+                    "number": 25000,
+                    "title": "Computer Architecture",
+                    "sections": [
+                        {
+                            "crn": "13293",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 31,
+                                "capacity": 180,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 570,
+                                    "minutes": 50,
+                                    "room": "MATH 175",
+                                    "instructors": [
+                                        "Zhiyuan Li"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13299",
+                            "section": "L02",
+                            "type": "Laboratory",
+                            "method": null,
+                            "seats": {
+                                "open": 4,
+                                "capacity": 24,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 110,
+                                    "room": "LWSN B160",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-34800",
+                    "subject": "CS",
+                    "number": 34800,
+                    "title": "Information Systems",
+                    "sections": [
+                        {
+                            "crn": "13399",
+                            "section": "LE1",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 125,
+                                "capacity": 300,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "T",
+                                        "R"
+                                    ],
+                                    "start": 1050,
+                                    "minutes": 75,
+                                    "room": "CL50 224",
+                                    "instructors": [
+                                        "Hisham Ramadan Benotman"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "13411",
+                            "section": "P04",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 13,
+                                "capacity": 30,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "F"
+                                    ],
+                                    "start": 690,
+                                    "minutes": 50,
+                                    "room": "HAAS G050",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "cs-38100",
+                    "subject": "CS",
+                    "number": 38100,
+                    "title": "Introduction To The Analysis Of Algorithms",
+                    "sections": [
+                        {
+                            "crn": "35051",
+                            "section": "LE2",
+                            "type": "Lecture",
+                            "method": null,
+                            "seats": {
+                                "open": 6,
+                                "capacity": 165,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "M",
+                                        "W",
+                                        "F"
+                                    ],
+                                    "start": 750,
+                                    "minutes": 50,
+                                    "room": "BRNG 1278",
+                                    "instructors": [
+                                        "Paul A Valiant"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "crn": "21852",
+                            "section": "P06",
+                            "type": "Practice Study Observation",
+                            "method": null,
+                            "seats": {
+                                "open": 2,
+                                "capacity": 55,
+                                "waitCount": 0,
+                                "waitCapacity": 0
+                            },
+                            "meetings": [
+                                {
+                                    "days": [
+                                        "R"
+                                    ],
+                                    "start": 930,
+                                    "minutes": 50,
+                                    "room": "KNOY B033",
+                                    "instructors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "meta": {
+        "term": 202720,
+        "termName": "Spring 2027",
+        "fetchedAt": "2026-12-04T21:30:02.713Z",
+        "goal": "days",
+        "courses": [
+            {
+                "slug": "cs-25000",
+                "subject": "CS",
+                "number": 25000,
+                "title": "Computer Architecture",
+                "sections": 11
+            },
+            {
+                "slug": "cs-34800",
+                "subject": "CS",
+                "number": 34800,
+                "title": "Information Systems",
+                "sections": 14
+            },
+            {
+                "slug": "cs-38100",
+                "subject": "CS",
+                "number": 38100,
+                "title": "Introduction To The Analysis Of Algorithms",
+                "sections": 10
+            }
+        ],
+        "found": 90,
+        "capped": false,
+        "unknownPins": [],
+        "blockers": [],
+        "attribution": "Credit boiler.tools and the data source when you republish these numbers."
+    }
+}
